@@ -1,0 +1,1 @@
+Drag and drop the files on it.
